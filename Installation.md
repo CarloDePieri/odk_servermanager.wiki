@@ -5,7 +5,8 @@ You will need Python 3.8 installed on your machine. You can install it via
 [choco](https://chocolatey.org/packages/python/3.8.2) or via the [official package](https://www.python.org/ftp/python/3.8.2/python-3.8.2.exe).
 
 ## Download
-The quickest way to get this tool is to download the [latest release](https://github.com/CarloDePieri/odk_servermanager/releases/latest) from github. Simply download the zip and extract it.
+The quickest way to get this tool is to download the [latest release](https://github.com/CarloDePieri/odk_servermanager/releases/latest) from github. 
+Simply download the zip and extract it.
 
 Alternatively, if you prefer to more easily keep the tool updated, you may use [git](https://git-scm.com/download/win) directly.
 Once installed, run:
@@ -17,6 +18,7 @@ You can then keep it updated by running, in the `odksm` directory:
 $ git fetch
 $ git pull
 ```
+This will keep you on the stable `master` branch (while development happens on `testing`).
 
 ## Install
 Usage of a python virtual environment is strongly encouraged: install pipenv and prepare the venv by issuing these 
