@@ -12,5 +12,3 @@ Let's dive right in!
 
 
 [How does it work?](https://github.com/CarloDePieri/odk_servermanager/wiki/How_does_it_work)
-
-

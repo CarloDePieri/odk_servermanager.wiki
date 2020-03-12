@@ -38,3 +38,8 @@ This will re-link / re-copy mods, reset keys and re-compile config files.
 Keep in mind that when updating mods in the Arma 3 `!Workshop` folder the keys files will probably change. Sadly there's
  no way to magically link them in the instance, since the name of the file itself changes. This means that after updating 
  the mods you probably will need to update your server instance with ODKSM to re-link keys files.
+
+
+## More customization
+If you find yourself repeating some task specific to a certain addons or config edit, chances are that you may find useful
+tips in our [Advanced Usage](https://github.com/CarloDePieri/odk_servermanager/wiki/Advanced_Usage) page.
